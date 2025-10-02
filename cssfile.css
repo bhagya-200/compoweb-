@@ -1,0 +1,36 @@
+.first-div{
+    height:200px;
+    border:1px solid red;
+    /*margin-top:40px; margin is the space countedd from outside the border and
+    margin-bottom:40px; padding is the space counted from inside the boarder
+    margin-left:40px;
+    margin-right:40px;
+    padding-top: 100px;
+    padding-left: 100px;
+    padding-right: 100px;*/
+
+} 
+*{
+    font-size:20px;
+}
+.myclass{
+    color:red;
+}
+#myid{
+    background-color: green;
+}
+div{
+    height:100px;
+    width:100px;
+    border:2px solid blue;
+}
+[href="https://www.boltiot.com"]{
+    color:red;
+}
+h1,div{
+    color:blue;
+}
+.family-line span{
+    color:blue;
+
+}

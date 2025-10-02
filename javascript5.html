@@ -1,0 +1,64 @@
+<!--<!DOCTYPE html>
+<html>
+    <head>
+    <title></title>
+    </head>
+    <body>
+        <p id="output">defaulttext</p>
+        <input id="user_number">
+        <button onclick="update_user()">submiy</button>
+        <script type="text/javascript">
+        function update_user(){
+            document.getElementById("output").style.color="red";
+            user_number =document.getElementById("user_number").value;
+            httpRequest=new XTMHttpRequest();
+            httpRequest.open("GET","https://reqres.in/api/users/"+
+                    user_number);
+            httpRequest.send();
+            httpRequest.onreadystatechange=function(){
+                if(tis.readyState==4&& this.status==200){
+                   user_data=JSON.parse(this.responseText);
+                   document.getElementById("output").innerHTML=argumentsuser_data.data.first_name;
+
+                }
+
+            }
+
+
+        }
+
+        </script>
+</html>-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+</head>
+<body>
+    <img src="pic2.png" id="myimage" onclick="update_image()">
+    <p id="output">defaulttext</p>
+    <input id="user_number">
+    <button onclick="update_user()">Submit</button>
+
+    <script type="text/javascript">
+        function update_user() {
+            document.getElementById("output").style.color = "red";
+            document.getElementById("output").style.fontSize = "20px";
+            user_number = document.getElementById("user_number").value;
+            httpRequest = new XMLHttpRequest(); // Corrected spelling
+            httpRequest.open("GET", "https://reqres.in/api/users/" + user_number, true);
+            httpRequest.send();
+
+            httpRequest.onreadystatechange = function () {
+                if (this.readyState === 4 && this.status === 200) {
+                    let user_data = JSON.parse(this.responseText);
+                    document.getElementById("output").innerHTML = user_data.data.first_name;
+                }
+            }
+        }
+        function update_image(){
+         document.getElementById("myimage").src="pic4.png";
+        }
+    </script>
+</body>
+</html>

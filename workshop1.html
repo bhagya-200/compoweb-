@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESTAPI + Fetch Demo</title>
+</head>
+<body>
+    <h1>REST API + Fetch Example</h1>
+    <button id="getMessageBtn">Get Greetings</button>
+    <p id="output"></p>
+
+    <script>
+        document.getElementById("getMessageBtn").addEventListener("click", () => {
+            fetch("http://localhost:5000/greet")
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById("output").textContent = data.message;
+                })
+                .catch(error => {
+                    document.getElementById("output").textContent = "Error: " + error;
+                });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+</head>
+<body>
+    
+    <p id="output">defaulttext</p>
+    <input id="city">
+    <button onclick="update_user">Submit</button>
+
+    <script type="text/javascript">
+        function show_text() {
+            document.getElementById("output").style.color = "red";
+            document.getElementById("output").style.fontSize = "20px";
+            city = document.getElementById("city").value;
+            httpRequest = new XMLHttpRequest(); // Corrected spelling
+            httpRequest.open("GET", "https://reqres.in/api/users/" + user_number, true);
+            httpRequest.send();
+
+            httpRequest.onreadystatechange = function () {
+                if (this.readyState === 4 && this.status === 200) {
+                    let user_data = JSON.parse(this.responseText);
+                    document.getElementById("output").innerHTML = user_data.data.first_name;
+                }
+            }
+        }
+       
+    </script>
+</body>
+</html>

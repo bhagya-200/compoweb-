@@ -1,0 +1,81 @@
+.available-coffee{
+    color: orange;
+    height: 300px;
+    width: 300px;
+}
+.out-of-stock{
+   
+    /* border:2px dotted red;*/
+   /* border-style: dotted;
+    border-width: 2px;
+    border-color: red;*/
+    border-top-style: dotted;
+    border-top-color: 2px;
+    border-top-color: red;
+    border-bottom-style: dotted;
+    border-bottom-color: 2px;
+    border-bottom-color: red;
+    font-size:17px;
+    font-style: italic;
+    font-family: Georgia;
+}
+.footer{
+    background-color: black;
+    color:white;
+    height:100px;
+    font-size: 20px;
+    text-align:center ;
+}
+.in-stock{
+    background-color: green;
+}
+#Mocha{
+    color:grey;
+}
+#Cauppuccino{
+    color: blue;
+}
+.img1{
+    height:80%;
+    width:80%;
+
+}
+.img2{
+    height:66%;
+    width:80%;
+
+}
+/*table,th,td{
+    border:1px solid black;
+}*/
+.pricing{
+    width:100px;
+    border: 2px solid green;
+    font-family:"Arial Black", Gadget, sans-serif ;
+    text-align: center;
+}
+.captioning{
+    color:blue;
+
+}
+.coffee-list{
+    list-style-type:square;
+
+}
+th{
+    background-color: green;
+    height:50px;
+    color:white;
+    font-size:22;
+}
+td{
+    height:50px;
+    font-size: 21px;
+    color:black;
+}
+.tr-out-of-stock:hover{
+ background-color: red;
+}
+.tr-in-of-stock:hover{
+ background-color: greenyellow;
+}
